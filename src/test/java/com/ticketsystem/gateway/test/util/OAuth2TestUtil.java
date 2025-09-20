@@ -1,7 +1,7 @@
-package com.ticketsystem.gateway.test.util;
+package com.ridehub.gateway.test.util;
 
-import com.ticketsystem.gateway.security.AuthoritiesConstants;
-import com.ticketsystem.gateway.security.SecurityUtils;
+import com.ridehub.gateway.security.AuthoritiesConstants;
+import com.ridehub.gateway.security.SecurityUtils;
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
 import java.util.Collection;

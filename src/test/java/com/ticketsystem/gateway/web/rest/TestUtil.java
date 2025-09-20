@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.web.rest;
+package com.ridehub.gateway.web.rest;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

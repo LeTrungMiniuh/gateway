@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.web.rest.errors;
+package com.ridehub.gateway.web.rest.errors;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;

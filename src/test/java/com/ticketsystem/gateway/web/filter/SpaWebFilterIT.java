@@ -1,7 +1,7 @@
-package com.ticketsystem.gateway.web.filter;
+package com.ridehub.gateway.web.filter;
 
-import com.ticketsystem.gateway.IntegrationTest;
-import com.ticketsystem.gateway.security.AuthoritiesConstants;
+import com.ridehub.gateway.IntegrationTest;
+import com.ridehub.gateway.security.AuthoritiesConstants;
 import java.time.Duration;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

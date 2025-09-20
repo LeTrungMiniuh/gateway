@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway;
+package com.ridehub.gateway;
 
 import static com.tngtech.archunit.base.DescribedPredicate.alwaysTrue;
 import static com.tngtech.archunit.core.domain.JavaClass.Predicates.belongToAnyOf;
@@ -28,6 +28,6 @@ class TechnicalStructureTest {
 
         .ignoreDependency(belongToAnyOf(GatewayApp.class), alwaysTrue())
         .ignoreDependency(alwaysTrue(), belongToAnyOf(
-            com.ticketsystem.gateway.config.ApplicationProperties.class
+            com.ridehub.gateway.config.ApplicationProperties.class
         ));
 }

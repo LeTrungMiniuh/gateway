@@ -1,8 +1,8 @@
-package com.ticketsystem.gateway.web.rest.errors;
+package com.ridehub.gateway.web.rest.errors;
 
 import static org.springframework.security.test.web.reactive.server.SecurityMockServerConfigurers.csrf;
 
-import com.ticketsystem.gateway.IntegrationTest;
+import com.ridehub.gateway.IntegrationTest;
 import org.hamcrest.core.AnyOf;
 import org.hamcrest.core.IsEqual;
 import org.junit.jupiter.api.BeforeEach;

@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.security.oauth2;
+package com.ridehub.gateway.security.oauth2;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;

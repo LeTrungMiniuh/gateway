@@ -1,12 +1,12 @@
-package com.ticketsystem.gateway.web.rest;
+package com.ridehub.gateway.web.rest;
 
-import static com.ticketsystem.gateway.test.util.OAuth2TestUtil.TEST_USER_LOGIN;
-import static com.ticketsystem.gateway.test.util.OAuth2TestUtil.authenticationToken;
-import static com.ticketsystem.gateway.test.util.OAuth2TestUtil.registerAuthenticationToken;
+import static com.ridehub.gateway.test.util.OAuth2TestUtil.TEST_USER_LOGIN;
+import static com.ridehub.gateway.test.util.OAuth2TestUtil.authenticationToken;
+import static com.ridehub.gateway.test.util.OAuth2TestUtil.registerAuthenticationToken;
 import static org.springframework.security.test.web.reactive.server.SecurityMockServerConfigurers.*;
 
-import com.ticketsystem.gateway.IntegrationTest;
-import com.ticketsystem.gateway.security.AuthoritiesConstants;
+import com.ridehub.gateway.IntegrationTest;
+import com.ridehub.gateway.security.AuthoritiesConstants;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;

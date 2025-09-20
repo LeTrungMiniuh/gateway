@@ -1,8 +1,8 @@
-package com.ticketsystem.gateway;
+package com.ridehub.gateway;
 
-import com.ticketsystem.gateway.config.AsyncSyncConfiguration;
-import com.ticketsystem.gateway.config.JacksonConfiguration;
-import com.ticketsystem.gateway.config.TestSecurityConfiguration;
+import com.ridehub.gateway.config.AsyncSyncConfiguration;
+import com.ridehub.gateway.config.JacksonConfiguration;
+import com.ridehub.gateway.config.TestSecurityConfiguration;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;

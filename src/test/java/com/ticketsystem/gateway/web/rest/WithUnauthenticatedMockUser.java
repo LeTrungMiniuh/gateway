@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.web.rest;
+package com.ridehub.gateway.web.rest;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.domain;
+package com.ridehub.gateway.domain;
 
 import java.math.BigDecimal;
 import java.time.ZoneOffset;

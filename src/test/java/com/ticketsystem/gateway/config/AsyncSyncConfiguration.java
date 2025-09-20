@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.config;
+package com.ridehub.gateway.config;
 
 import java.util.concurrent.Executor;
 import org.springframework.context.annotation.Bean;

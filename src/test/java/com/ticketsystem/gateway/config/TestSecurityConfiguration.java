@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.config;
+package com.ridehub.gateway.config;
 
 import static org.mockito.Mockito.mock;
 

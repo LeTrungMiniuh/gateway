@@ -1,4 +1,4 @@
-package com.ticketsystem.gateway.security;
+package com.ridehub.gateway.security;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

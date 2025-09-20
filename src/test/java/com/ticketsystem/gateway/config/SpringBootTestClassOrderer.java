@@ -1,6 +1,6 @@
-package com.ticketsystem.gateway.config;
+package com.ridehub.gateway.config;
 
-import com.ticketsystem.gateway.IntegrationTest;
+import com.ridehub.gateway.IntegrationTest;
 import java.util.Comparator;
 import org.junit.jupiter.api.ClassDescriptor;
 import org.junit.jupiter.api.ClassOrderer;
